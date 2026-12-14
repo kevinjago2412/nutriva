@@ -1,0 +1,465 @@
+{
+  "_note": "Starter database with approximate per 100 g values in TKPI style. Verify against an official food composition table before relying on readings.",
+  "foods": [
+    {
+      "name": "Nasi putih",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 130,
+      "carbohydrate_g": 28.2,
+      "protein_g": 2.7,
+      "fat_g": 0.3,
+      "fiber_g": 0.4
+    },
+    {
+      "name": "Nasi merah",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 149,
+      "carbohydrate_g": 32.5,
+      "protein_g": 2.8,
+      "fat_g": 0.4,
+      "fiber_g": 1.8
+    },
+    {
+      "name": "Mie goreng",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 190,
+      "carbohydrate_g": 28.0,
+      "protein_g": 4.5,
+      "fat_g": 6.5,
+      "fiber_g": 1.5
+    },
+    {
+      "name": "Roti tawar",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 248,
+      "carbohydrate_g": 46.0,
+      "protein_g": 8.0,
+      "fat_g": 3.2,
+      "fiber_g": 2.7
+    },
+    {
+      "name": "Kentang rebus",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 87,
+      "carbohydrate_g": 20.1,
+      "protein_g": 1.9,
+      "fat_g": 0.1,
+      "fiber_g": 1.8
+    },
+    {
+      "name": "Ubi jalar rebus",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 86,
+      "carbohydrate_g": 20.1,
+      "protein_g": 1.6,
+      "fat_g": 0.1,
+      "fiber_g": 3.0
+    },
+    {
+      "name": "Singkong rebus",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 146,
+      "carbohydrate_g": 34.7,
+      "protein_g": 1.2,
+      "fat_g": 0.3,
+      "fiber_g": 1.8
+    },
+    {
+      "name": "Jagung rebus",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 96,
+      "carbohydrate_g": 21.0,
+      "protein_g": 3.4,
+      "fat_g": 1.5,
+      "fiber_g": 2.4
+    },
+    {
+      "name": "Bubur ayam",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 68,
+      "carbohydrate_g": 9.5,
+      "protein_g": 3.5,
+      "fat_g": 1.8,
+      "fiber_g": 0.5
+    },
+    {
+      "name": "Lontong",
+      "category": "carbohydrate",
+      "basis_g": 100,
+      "energy_kcal": 123,
+      "carbohydrate_g": 27.0,
+      "protein_g": 2.0,
+      "fat_g": 0.4,
+      "fiber_g": 0.8
+    },
+    {
+      "name": "Ayam goreng",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 246,
+      "carbohydrate_g": 0.0,
+      "protein_g": 27.0,
+      "fat_g": 14.0,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Ayam bakar",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 195,
+      "carbohydrate_g": 0.0,
+      "protein_g": 29.0,
+      "fat_g": 8.0,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Telur rebus",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 155,
+      "carbohydrate_g": 1.1,
+      "protein_g": 13.0,
+      "fat_g": 11.0,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Telur dadar",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 196,
+      "carbohydrate_g": 1.5,
+      "protein_g": 12.0,
+      "fat_g": 15.0,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Ikan kembung goreng",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 205,
+      "carbohydrate_g": 0.0,
+      "protein_g": 24.0,
+      "fat_g": 11.0,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Ikan lele goreng",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 190,
+      "carbohydrate_g": 0.0,
+      "protein_g": 22.0,
+      "fat_g": 10.5,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Daging sapi rendang",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 270,
+      "carbohydrate_g": 4.0,
+      "protein_g": 26.0,
+      "fat_g": 17.0,
+      "fiber_g": 0.5
+    },
+    {
+      "name": "Tempe goreng",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 201,
+      "carbohydrate_g": 9.0,
+      "protein_g": 19.0,
+      "fat_g": 11.0,
+      "fiber_g": 4.0
+    },
+    {
+      "name": "Tahu goreng",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 115,
+      "carbohydrate_g": 2.5,
+      "protein_g": 10.0,
+      "fat_g": 7.0,
+      "fiber_g": 1.5
+    },
+    {
+      "name": "Udang goreng",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 170,
+      "carbohydrate_g": 2.0,
+      "protein_g": 24.0,
+      "fat_g": 7.0,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Bakso sapi",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 140,
+      "carbohydrate_g": 8.0,
+      "protein_g": 11.0,
+      "fat_g": 6.5,
+      "fiber_g": 0.5
+    },
+    {
+      "name": "Sosis ayam",
+      "category": "protein",
+      "basis_g": 100,
+      "energy_kcal": 240,
+      "carbohydrate_g": 4.0,
+      "protein_g": 12.0,
+      "fat_g": 19.0,
+      "fiber_g": 0.5
+    },
+    {
+      "name": "Sayur bayam bening",
+      "category": "vegetable",
+      "basis_g": 100,
+      "energy_kcal": 23,
+      "carbohydrate_g": 3.6,
+      "protein_g": 2.9,
+      "fat_g": 0.4,
+      "fiber_g": 2.2
+    },
+    {
+      "name": "Tumis kangkung",
+      "category": "vegetable",
+      "basis_g": 100,
+      "energy_kcal": 45,
+      "carbohydrate_g": 4.5,
+      "protein_g": 2.5,
+      "fat_g": 2.0,
+      "fiber_g": 2.0
+    },
+    {
+      "name": "Sayur sop",
+      "category": "vegetable",
+      "basis_g": 100,
+      "energy_kcal": 35,
+      "carbohydrate_g": 5.5,
+      "protein_g": 1.5,
+      "fat_g": 0.8,
+      "fiber_g": 1.6
+    },
+    {
+      "name": "Capcay",
+      "category": "vegetable",
+      "basis_g": 100,
+      "energy_kcal": 55,
+      "carbohydrate_g": 7.0,
+      "protein_g": 2.5,
+      "fat_g": 2.0,
+      "fiber_g": 2.2
+    },
+    {
+      "name": "Tumis buncis wortel",
+      "category": "vegetable",
+      "basis_g": 100,
+      "energy_kcal": 50,
+      "carbohydrate_g": 7.5,
+      "protein_g": 1.8,
+      "fat_g": 1.8,
+      "fiber_g": 2.8
+    },
+    {
+      "name": "Sayur lodeh",
+      "category": "vegetable",
+      "basis_g": 100,
+      "energy_kcal": 85,
+      "carbohydrate_g": 6.0,
+      "protein_g": 2.5,
+      "fat_g": 6.0,
+      "fiber_g": 2.0
+    },
+    {
+      "name": "Urap sayur",
+      "category": "vegetable",
+      "basis_g": 100,
+      "energy_kcal": 95,
+      "carbohydrate_g": 8.0,
+      "protein_g": 3.0,
+      "fat_g": 6.0,
+      "fiber_g": 3.5
+    },
+    {
+      "name": "Lalapan mentimun",
+      "category": "vegetable",
+      "basis_g": 100,
+      "energy_kcal": 15,
+      "carbohydrate_g": 3.6,
+      "protein_g": 0.7,
+      "fat_g": 0.1,
+      "fiber_g": 0.5
+    },
+    {
+      "name": "Pisang ambon",
+      "category": "fruit",
+      "basis_g": 100,
+      "energy_kcal": 105,
+      "carbohydrate_g": 27.0,
+      "protein_g": 1.2,
+      "fat_g": 0.3,
+      "fiber_g": 2.6
+    },
+    {
+      "name": "Apel",
+      "category": "fruit",
+      "basis_g": 100,
+      "energy_kcal": 52,
+      "carbohydrate_g": 14.0,
+      "protein_g": 0.3,
+      "fat_g": 0.2,
+      "fiber_g": 2.4
+    },
+    {
+      "name": "Jeruk",
+      "category": "fruit",
+      "basis_g": 100,
+      "energy_kcal": 47,
+      "carbohydrate_g": 12.0,
+      "protein_g": 0.9,
+      "fat_g": 0.1,
+      "fiber_g": 2.4
+    },
+    {
+      "name": "Mangga",
+      "category": "fruit",
+      "basis_g": 100,
+      "energy_kcal": 60,
+      "carbohydrate_g": 15.0,
+      "protein_g": 0.8,
+      "fat_g": 0.4,
+      "fiber_g": 1.6
+    },
+    {
+      "name": "Pepaya",
+      "category": "fruit",
+      "basis_g": 100,
+      "energy_kcal": 43,
+      "carbohydrate_g": 11.0,
+      "protein_g": 0.5,
+      "fat_g": 0.3,
+      "fiber_g": 1.7
+    },
+    {
+      "name": "Semangka",
+      "category": "fruit",
+      "basis_g": 100,
+      "energy_kcal": 30,
+      "carbohydrate_g": 7.6,
+      "protein_g": 0.6,
+      "fat_g": 0.2,
+      "fiber_g": 0.4
+    },
+    {
+      "name": "Melon",
+      "category": "fruit",
+      "basis_g": 100,
+      "energy_kcal": 34,
+      "carbohydrate_g": 8.2,
+      "protein_g": 0.8,
+      "fat_g": 0.2,
+      "fiber_g": 0.9
+    },
+    {
+      "name": "Anggur",
+      "category": "fruit",
+      "basis_g": 100,
+      "energy_kcal": 69,
+      "carbohydrate_g": 18.0,
+      "protein_g": 0.7,
+      "fat_g": 0.2,
+      "fiber_g": 0.9
+    },
+    {
+      "name": "Susu UHT",
+      "category": "other",
+      "basis_g": 100,
+      "energy_kcal": 61,
+      "carbohydrate_g": 4.8,
+      "protein_g": 3.2,
+      "fat_g": 3.3,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Yogurt",
+      "category": "other",
+      "basis_g": 100,
+      "energy_kcal": 63,
+      "carbohydrate_g": 4.7,
+      "protein_g": 3.5,
+      "fat_g": 3.3,
+      "fiber_g": 0.0
+    },
+    {
+      "name": "Kerupuk",
+      "category": "other",
+      "basis_g": 100,
+      "energy_kcal": 480,
+      "carbohydrate_g": 62.0,
+      "protein_g": 3.0,
+      "fat_g": 24.0,
+      "fiber_g": 1.0
+    },
+    {
+      "name": "Sambal",
+      "category": "other",
+      "basis_g": 100,
+      "energy_kcal": 90,
+      "carbohydrate_g": 12.0,
+      "protein_g": 2.0,
+      "fat_g": 4.0,
+      "fiber_g": 3.0
+    },
+    {
+      "name": "Kecap manis",
+      "category": "other",
+      "basis_g": 100,
+      "energy_kcal": 220,
+      "carbohydrate_g": 52.0,
+      "protein_g": 2.0,
+      "fat_g": 0.5,
+      "fiber_g": 0.5
+    },
+    {
+      "name": "Puding cokelat",
+      "category": "other",
+      "basis_g": 100,
+      "energy_kcal": 130,
+      "carbohydrate_g": 22.0,
+      "protein_g": 3.0,
+      "fat_g": 3.5,
+      "fiber_g": 1.0
+    },
+    {
+      "name": "Biskuit",
+      "category": "other",
+      "basis_g": 100,
+      "energy_kcal": 450,
+      "carbohydrate_g": 68.0,
+      "protein_g": 6.0,
+      "fat_g": 17.0,
+      "fiber_g": 2.5
+    },
+    {
+      "name": "Cokelat batang",
+      "category": "other",
+      "basis_g": 100,
+      "energy_kcal": 535,
+      "carbohydrate_g": 59.0,
+      "protein_g": 5.0,
+      "fat_g": 30.0,
+      "fiber_g": 3.5
+    }
+  ]
+}
